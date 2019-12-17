@@ -5,3 +5,8 @@ https://stackoverflow.com/questions/13160357/adding-custom-class-to-tooltip/4340
 
 
 https://www.jqueryscript.net/tooltip/jQuery-Custom-Bootstrap-3-4-Tooltips.html
+
+
+
+Enhancement:
+http://www.urbanui.com/calmui/template/demo/vertical-default-light/pages/ui-features/tooltips.html
